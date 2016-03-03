@@ -24,5 +24,6 @@ The user gets to a random value (say 16) and stays, the dealer starts with a ran
 ## User Story #3:  
 ### Card:  
 ### Conversation:  
-- 
+-  
+
 ### Confirmation:  
