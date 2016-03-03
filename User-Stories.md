@@ -7,7 +7,7 @@ As a user I want the option of choosing to hit, stay, or split so I feel that th
 - The game will be implemented with the American deck, which consists of 52 cards, divided into 4 suits: spade. clubs, hearts, and diamonds  
   
 ### Confirmation:  
-There will be buttons for the user to choose what they want to do. If they click the hit button, another card will be dealt to them. If they click the say button, the dealer will do their moves until they get to 17 or bust. If they hit the split button, the user's cards will be split into two separate deals. 
+There will be buttons for the user to choose what they want to do. If they click the hit button, another card will be dealt to them. If they click the stay button, the dealer will do their moves until they get to 17 or bust. If they hit the split button, the user's cards will be split into two separate deals. 
   
 ## User Story #2:  
 ### Card:  
