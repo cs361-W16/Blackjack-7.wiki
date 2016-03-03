@@ -20,4 +20,9 @@ As a user I want the dealer to play by "Dealer Rules" so I feel immersed while p
       - if the dealer and user have the same amount then it is a draw and no one wins
 
 ### Confirmation:  
-The user gets to a random value (say 16) and stays, the dealer starts with a random value (say 16) then the dealer will hit and either win or lose based on the next card.
+The user gets to a random value (say 16) and stays, the dealer starts with a random value (say 16) then the dealer will hit and either win or lose based on the next card.  
+## User Story #3:  
+### Card:  
+### Conversation:  
+- 
+### Confirmation:  
