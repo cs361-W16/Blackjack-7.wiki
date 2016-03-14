@@ -1,4 +1,4 @@
 Welcome to the Blackjack-7 wiki!
-UML Proposal is on the Code page and under the UML issue assigned to Schultsa.
+UML Proposal and UML Final is on the Code page . Was not able to upload to wiki.
 
 Prototypes are on the prototype issue assigned to charan96.
